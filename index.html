@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria Profissional Estilo Pinterest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Galeria de Fotos Profissional</h1>
+  <div class="header-buttons">
+    <button id="modo-dono-btn">Modo Dono</button>
+    <select id="filtro-categoria">
+      <option value="todas">Todas Categorias</option>
+    </select>
+  </div>
+</header>
+<div id="painel-dono" class="hidden">
+  <h2>Adicionar / Editar Foto</h2>
+  <input type="file" id="upload-foto" accept="image/*">
+  <input type="text" id="titulo-foto" placeholder="Título da foto">
+  <input type="text" id="descricao-foto" placeholder="Descrição da foto">
+  <input type="text" id="categoria-foto" placeholder="Categoria (ex: Natureza)">
+  <button id="adicionar-foto-btn">Adicionar Foto</button>
+</div>
+<main class="grid-container" id="galeria"></main>
+<div id="modal" class="hidden">
+  <span id="fechar-modal">&times;</span>
+  <img id="modal-img" src="" alt="">
+  <div id="modal-info">
+    <h3 id="modal-titulo"></h3>
+    <p id="modal-descricao"></p>
+    <button id="baixar-btn">Baixar Imagem</button>
+    <div class="modal-nav">
+      <button id="prev-btn">&#10094;</button>
+      <button id="next-btn">&#10095;</button>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

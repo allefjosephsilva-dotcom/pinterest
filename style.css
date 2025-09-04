@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background: #f5f5f5; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+header h1 { color: #333; }
+.header-buttons button, .header-buttons select { padding: 8px 12px; margin-left: 10px; border-radius: 5px; border: none; cursor: pointer; background: #0077ff; color: #fff; }
+.header-buttons button:hover { background: #005ecc; }
+#painel-dono { padding: 15px; background: #fff; margin: 10px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+#painel-dono.hidden { display: none; }
+#painel-dono input, #painel-dono button { display: block; margin: 10px 0; padding: 8px; width: 100%; max-width: 400px; }
+.grid-container { column-count: 4; column-gap: 15px; padding: 15px; }
+.grid-item { display: inline-block; margin-bottom: 15px; width: 100%; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: transform 0.3s; position: relative; }
+.grid-item img { width: 100%; display: block; cursor: pointer; }
+.grid-item:hover { transform: scale(1.03); }
+.grid-item .info { padding: 10px; }
+.grid-item .info h3 { margin-bottom: 5px; font-size: 16px; }
+.grid-item .info p { font-size: 14px; color: #555; }
+.grid-item .info .categoria { font-size: 12px; color: #999; }
+@media(max-width:1200px){ .grid-container { column-count: 3; } }
+@media(max-width:900px){ .grid-container { column-count: 2; } }
+@media(max-width:600px){ .grid-container { column-count: 1; } }
+#modal { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0,0,0,0.9); display: flex; justify-content: center; align-items: center; z-index: 1000; flex-direction: column; }
+#modal.hidden { display: none; }
+#modal img { max-width: 80%; max-height: 80%; border-radius: 10px; }
+#fechar-modal { position: absolute; top: 20px; right: 30px; font-size: 40px; color: #fff; cursor: pointer; }
+#modal-info { text-align: center; color: #fff; margin-top: 10px; }
+#modal-info h3 { margin-bottom: 5px; }
+#modal-info p { margin-bottom: 10px; }
+#modal-info button { padding: 8px 12px; border-radius: 5px; border: none; cursor: pointer; background: #0077ff; color: #fff; margin-bottom: 5px; }
+#modal-info button:hover { background: #005ecc; }
+.modal-nav button { background: none; border: none; color: #fff; font-size: 30px; cursor: pointer; margin: 0 20px; }
